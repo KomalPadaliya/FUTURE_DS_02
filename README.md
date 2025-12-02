@@ -20,7 +20,7 @@ DAX Measures<br>
 Power Query Transformations<br>
 CSV Dataset (Facebook/Instagram Ads)<br>
 
-🔍 Insights: Generated<br>
+🔍 Insights Generated:<br>
 Identified best-performing age groups and interests<br>
 Measured cost efficiency (CPC, CPA, ROI)<br>
 Visualized CTR decline over reporting period<br>
