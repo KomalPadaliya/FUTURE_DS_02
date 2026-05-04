@@ -1,4 +1,4 @@
-# FUTURE_DS_02
+# Social Media Campaign Performance Tracker
 Social Media Campaign Performance Tracker: <br>
 A Power BI dashboard designed to analyze Facebook & Instagram ad campaigns, focused on performance, engagement, CTR, CPA, and ROI.
 
